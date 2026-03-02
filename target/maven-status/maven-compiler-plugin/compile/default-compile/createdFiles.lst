@@ -1,0 +1,5 @@
+com\example\productcrud\models\Category.class
+com\example\productcrud\controllers\ProductController.class
+com\example\productcrud\models\Product.class
+com\example\productcrud\ProductCrudApplication.class
+com\example\productcrud\services\ProductService.class
